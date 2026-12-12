@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes","u":"allclasses-index.html"},{"p":"<Unnamed>","l":"FileItem"},{"p":"<Unnamed>","l":"FileManagerApp"},{"p":"<Unnamed>","l":"FileService"},{"p":"<Unnamed>","l":"Launcher"},{"p":"<Unnamed>","l":"SizeFormatter"}];updateSearchResults();
